@@ -1,0 +1,13 @@
+{
+  "name": "secure-authentication-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly secure local authentication service",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

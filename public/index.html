@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Secure Authentication Lab</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Secure Authentication Lab</h1>
+    <p class="subtitle">Local demo: scrypt hashing, validation, rate limits, and expiring sessions.</p>
+    <section id="status" class="status">Checking session...</section>
+    <form id="auth-form">
+      <label>Username <input id="username" name="username" autocomplete="username" required pattern="[a-zA-Z0-9_-]{3,32}" maxlength="32"></label>
+      <label>Password <input id="password" name="password" type="password" autocomplete="current-password" required minlength="12" maxlength="128"></label>
+      <div class="actions">
+        <button type="button" id="register">Create account</button>
+        <button type="submit" id="login">Log in</button>
+        <button type="button" id="logout" hidden>Log out</button>
+      </div>
+    </form>
+    <pre id="result" aria-live="polite"></pre>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
